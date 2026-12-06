@@ -58,8 +58,9 @@ Python backend developer focused on APIs, asynchronous services, databases and c
 ## GitHub statistics
 
 <div align="center">
-  <img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=KamenskiyIlya&show_icons=true&hide_border=true&bg_color=0D1117&title_color=34D399&text_color=C9D1D9&icon_color=10B981&ring_color=10B981" />
-  <img width="41%" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KamenskiyIlya&layout=compact&hide_border=true&bg_color=0D1117&title_color=34D399&text_color=C9D1D9&langs_count=6" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KamenskiyIlya&theme=github_dark" alt="GitHub statistics"/>
+
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KamenskiyIlya&theme=github_dark" alt="Most used languages"/>
   <br />
   <img width="90%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=KamenskiyIlya&hide_border=true&background=0D1117&ring=10B981&fire=34D399&currStreakLabel=34D399&sideLabels=C9D1D9&dates=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3" />
 </div>
@@ -67,7 +68,7 @@ Python backend developer focused on APIs, asynchronous services, databases and c
 ## Contribution activity
 
 <div align="center">
-  <img width="100%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=KamenskiyIlya&bg_color=0D1117&color=34D399&line=10B981&point=A7F3D0&area=true&area_color=10B981&hide_border=true" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KamenskiyIlya&theme=github_dark" alt="Contribution activity"/>
   <!-- Snake images become available after the first successful workflow run. -->
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KamenskiyIlya/KamenskiyIlya/output/github-snake-dark.svg" />
