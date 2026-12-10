@@ -64,20 +64,3 @@ Python backend developer focused on APIs, asynchronous services, databases and c
   <br />
   <img width="90%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=KamenskiyIlya&hide_border=true&background=0D1117&ring=10B981&fire=34D399&currStreakLabel=34D399&sideLabels=C9D1D9&dates=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3" />
 </div>
-
-## Contribution activity
-
-<div align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KamenskiyIlya&theme=github_dark" alt="Contribution activity"/>
-  <!-- Snake images become available after the first successful workflow run. -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KamenskiyIlya/KamenskiyIlya/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KamenskiyIlya/KamenskiyIlya/output/github-snake.svg" />
-    <img width="100%" alt="Animated contribution snake" src="https://raw.githubusercontent.com/KamenskiyIlya/KamenskiyIlya/output/github-snake.svg" />
-  </picture>
-</div>
-
-<div align="center">
-  <sub>Code. Build. Improve. Repeat.</sub>
-  <img width="100%" alt="Emerald footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:022C22,50:065F46,100:10B981&height=100&section=footer" />
-</div>
